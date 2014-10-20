@@ -30,17 +30,17 @@ await table.InsertOrReplace(dictionaries);
 ## Query
 ### Partition & Row
 ```
-table.QueryByPartitionAndRow<Model>("partition", "key");
+await table.QueryByPartitionAndRow<Model>("partition", "key");
 ```
 ### Partition
 ```
-table.QueryByPartition<Model>("partition");
+await table.QueryByPartition<Model>("partition");
 ```
 ### Row
 ```
-table.QueryByRow<Model>("key");
+await table.QueryByRow<Model>("key");
 ```
 ### Generic
 ```
-table.Query<Model>(new TableQuery<Model>());
+await table.Query<Model>(new TableQuery<Model>());
 ```
