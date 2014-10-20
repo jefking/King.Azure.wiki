@@ -22,11 +22,11 @@ await storage.InsertOrReplace(entity);
 ```
 table.QueryByPartitionAndRow<Model>("partition", "key");
 ```
-### Query by Partition
+### Partition
 ```
 table.QueryByPartition<Model>("partition");
 ```
-### Query by Row
+### Row
 ```
 table.QueryByRow<Model>("key");
 ```
