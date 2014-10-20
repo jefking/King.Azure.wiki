@@ -22,6 +22,11 @@ entity.Add("RowKey", "MyRow");
 entity.Add("CustomValue", Guid.NewGuid());
 await storage.InsertOrReplace(entity);
 ```
+### Dictionaries
+```
+var dictionaries = new List<IDictionary<string, object>>();
+await table.InsertOrReplace(dictionaries);
+```
 ## Query
 ### Partition & Row
 ```
