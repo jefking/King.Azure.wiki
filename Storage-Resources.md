@@ -1,15 +1,19 @@
-Get Table Storage
+## Initialize
 ```
 var resources = new AzureStorageResources("UseDevelopmentStorage=true");
+```
+## Table
+### Names
+```
 var tableNames = resources.TableNames();
 ```
-Get Blob Storage
+## Blob
+### Names
 ```
-var resources = new AzureStorageResources("UseDevelopmentStorage=true");
 var containerNames = resources.ContainerNames();
 ```
-Get Queue
+## Queue
+### Names
 ```
-var resources = new AzureStorageResources("UseDevelopmentStorage=true");
 var queueNames = resources.QueueNames();
 ```
