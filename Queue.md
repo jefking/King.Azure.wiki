@@ -1,10 +1,12 @@
 ```
 var queue = new StorageQueue(Queue", "UseDevelopmentStorage=true");
 await queue.CreateIfNotExists();
-
-//Queue Message
+```
+Queue Message
+```
 await queue.Save(Message);
-
-//Dequeue Message
+```
+Dequeue Message
+```
 await queue.Get();
 ```
