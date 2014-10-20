@@ -30,3 +30,7 @@ table.QueryByPartition<Model>("partition");
 ```
 table.QueryByRow<Model>("key");
 ```
+### Generic
+```
+table.Query<Model>(new TableQuery<Model>());
+```
