@@ -14,7 +14,7 @@ await container.Save("Model", model);
 await container.Get<object>("Model");
 ```
 ## Bytes
-### Save to Blob
+### Save
 ```
 var bytes = new byte[];
 await container.Save("Binary", bytes);
@@ -22,4 +22,14 @@ await container.Save("Binary", bytes);
 ### Get
 ```
 await container.Get("Binary");
+```
+## Text
+### Save
+```
+var text = "some string";
+await container.Save("Text", text);
+```
+### Get
+```
+await container.GetText("Text");
 ```
