@@ -3,7 +3,7 @@ Create
 var container = new Container("Data", "UseDevelopmentStorage=true");
 await container.CreateIfNotExists();
 ```
-Save Json Model to Blob
+Save Model to Blob (as JSON)
 ```
 var model = new object();
 await container.Save("Model", model);
