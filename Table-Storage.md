@@ -1,3 +1,4 @@
+Create
 ```
 var table = new TableStorage("Table", "UseDevelopmentStorage=true");
 await table.CreateIfNotExists();
