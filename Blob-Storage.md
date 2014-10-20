@@ -3,21 +3,23 @@
 var container = new Container("Data", "UseDevelopmentStorage=true");
 await container.CreateIfNotExists();
 ```
-### Save Model to Blob (as JSON)
+## Model
+### Save to Blob (as JSON)
 ```
 var model = new object();
 await container.Save("Model", model);
 ```
-### Get Model
+### Get
 ```
 await container.Get<object>("Model");
 ```
-### Save bytes to Blob
+## Bytes
+### Save to Blob
 ```
 var bytes = new byte[];
 await container.Save("Binary", bytes);
 ```
-### Get bytes
+### Get
 ```
 await container.Get("Binary");
 ```
