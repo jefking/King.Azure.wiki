@@ -1,4 +1,4 @@
-Create
+## Initialize
 ```
 var queue = new StorageQueue(Queue", "UseDevelopmentStorage=true");
 await queue.CreateIfNotExists();
