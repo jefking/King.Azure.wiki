@@ -17,7 +17,7 @@ Save bytes to Blob
 var bytes = new byte[];
 await container.Save("Binary", bytes);
 ```
-Get Bytes
+Get bytes
 ```
 await container.Get("Binary");
 ```
