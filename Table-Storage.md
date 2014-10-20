@@ -1,24 +1,29 @@
 ```
 var table = new TableStorage("Table", "UseDevelopmentStorage=true");
 await table.CreateIfNotExists();
-
-// Store Entity
+```
+Store Entity
+```
 var entity = new TableEntity();
 await table.Insert(entity);
-
-// Store Dictionary
+```
+Store Dictionary
+```
 var entity = new Dictionary<string, object>();
 entity.Add("PartitionKey", "MyPartition");
 entity.Add("RowKey", "MyRow");
 entity.Add("CustomValue", Guid.NewGuid());
 await storage.InsertOrReplace(entity);
-
-//Query by Partition & Row
+```
+Query by Partition & Row
+```
 table.QueryByPartitionAndRow<Model>("partition", "key");
-
-//Query by Partition
+```
+Query by Partition
+```
 table.QueryByPartition<Model>("partition");
-
-//Query by Row
+```
+Query by Row
+```
 table.QueryByRow<Model>("key");
 ```
