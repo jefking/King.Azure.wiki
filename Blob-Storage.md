@@ -1,4 +1,4 @@
-### Create
+### Initialize
 ```
 var container = new Container("Data", "UseDevelopmentStorage=true");
 await container.CreateIfNotExists();
