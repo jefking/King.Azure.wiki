@@ -12,7 +12,7 @@ await queue.Save(Message);
 ```
 await queue.Get();
 ```
-## Multiple
+### Multiple
 ```
 await queue.GetMany(32);
 ```
