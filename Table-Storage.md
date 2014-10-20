@@ -9,6 +9,11 @@ await table.CreateIfNotExists();
 var entity = new TableEntity();
 await table.Insert(entity);
 ```
+### Entities
+```
+var entities = new List<TableEntity>();
+await table.InsertOrReplace(entities);
+```
 ### Dictionary
 ```
 var entity = new Dictionary<string, object>();
